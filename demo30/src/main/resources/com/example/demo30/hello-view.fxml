@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="477.0" prefWidth="447.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo30.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Label fx:id="lblMessages" text="ДОБРО ПОЖАЛОВАТь" />
+   <AnchorPane prefHeight="368.0" prefWidth="413.0">
+      <children>
+         <Circle fx:id="circleOne" fill="#ff1f1f00" layoutX="62.0" layoutY="55.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleTwo" fill="#1f93ff00" layoutX="201.0" layoutY="55.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleThree" fill="#1f93ff00" layoutX="335.0" layoutY="55.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleFour" fill="#1f93ff00" layoutX="59.0" layoutY="179.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleFive" fill="#ff1f1f00" layoutX="201.0" layoutY="179.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleSix" fill="#1f93ff00" layoutX="335.0" layoutY="179.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleSeven" fill="#1f93ff00" layoutX="59.0" layoutY="298.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleEight" fill="#1f93ff00" layoutX="204.0" layoutY="298.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Circle fx:id="circleNine" fill="#1f93ff00" layoutX="335.0" layoutY="298.0" onDragDetected="#handleCellClick" radius="35.0" stroke="BLACK" strokeType="INSIDE" />
+         <Label fx:id="XOne" layoutX="55.0" layoutY="38.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XTwo" layoutX="194.0" layoutY="37.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XThree" layoutX="328.0" layoutY="37.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XFour" layoutX="52.0" layoutY="161.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XFive" layoutX="196.0" layoutY="161.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XSix" layoutX="328.0" layoutY="161.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XSeven" layoutX="52.0" layoutY="280.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XEight" layoutX="196.0" layoutY="280.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="XNine" layoutX="328.0" layoutY="280.0" text="X">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="OOne" layoutX="57.0" layoutY="47.0" text="0" visible="false">
+            <font>
+               <Font size="24.0" />
+            </font></Label>
+         <Label fx:id="OTwo" layoutX="196.0" layoutY="46.0" prefHeight="35.0" prefWidth="14.0" text="0" visible="false">
+            <font>
+               <Font size="24.0" />
+            </font></Label>
+         <Label fx:id="OThree" layoutX="331.0" layoutY="46.0" prefHeight="18.0" prefWidth="14.0" text="0" visible="false">
+            <font>
+               <Font size="24.0" />
+            </font></Label>
+         <Label fx:id="OFour" layoutX="55.0" layoutY="170.0" text="0" visible="false" />
+         <Label fx:id="OFive" layoutX="198.0" layoutY="165.0" text="0" visible="false">
+            <font>
+               <Font size="18.0" />
+            </font>
+         </Label>
+         <Label fx:id="OSix" layoutX="328.0" layoutY="161.0" prefHeight="35.0" prefWidth="3.0" text="0" visible="false">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="OSeven" layoutX="55.0" layoutY="280.0" text="0" visible="false">
+            <font>
+               <Font size="24.0" />
+            </font>
+         </Label>
+         <Label fx:id="OEight" layoutX="194.0" layoutY="263.0" prefHeight="50.0" prefWidth="3.0" text="0" visible="false">
+            <font>
+               <Font size="34.0" />
+            </font>
+         </Label>
+         <Label fx:id="ONine" layoutX="328.0" layoutY="280.0" text="0" visible="false">
+            <font>
+               <Font size="23.0" />
+            </font>
+         </Label>
+      </children>
+   </AnchorPane>
+    <Button onAction="#Restart" text="НАЧАТЬ" />
+</VBox>
